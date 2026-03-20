@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Models (too large for git — use Git LFS or HuggingFace Hub)
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Data
+data/*.csv
+data/*.parquet
+
+# Node
+node_modules/
+frontend/build/
+
+# Env
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker
+.dockerignore
+
+# OS
+.DS_Store
+Thumbs.db
